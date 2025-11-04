@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* simple tooltip overrides */
+.pointer-events-none { pointer-events: none; }
+.svg-tooltip {
+  position: absolute;
+  pointer-events: none;
+}
